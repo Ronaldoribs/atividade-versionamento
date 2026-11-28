@@ -7,3 +7,4 @@
 >>>>>>> feature1
 </BODY>
 </HTML>
+<!-- Alteração feita por outro programador -->
